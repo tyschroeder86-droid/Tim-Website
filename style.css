@@ -43,6 +43,12 @@ nav {
   font-weight: bold;
   color: #e8d5b0;
   letter-spacing: 0.5px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-brand:hover {
+  color: #fff;
 }
 
 .nav-links {
@@ -91,7 +97,6 @@ nav {
   overflow: hidden;
 }
 
-.dropdown:hover .dropdown-menu,
 .dropdown.open .dropdown-menu {
   display: block;
 }
@@ -382,7 +387,6 @@ nav {
 }
 
 .detail-card h3 {
-  font-size: 1rem;
   color: #0f3460;
   margin-bottom: 0.75rem;
   font-family: 'Arial', sans-serif;
